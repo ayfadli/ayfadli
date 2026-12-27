@@ -1,57 +1,18 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Fadli Ayoub, drawn in sound bars. Noise covers the name, then clears.">
-</picture>
+Hi, I'm Fadli Ayoub, a software engineer in Rabat, Morocco. I build web apps with TypeScript and Next.js, I work with language models in Python, and I write C at 1337, a 42 Network school where I've been a student since October 2025.
 
-# I build software to understand how it really works.
+I'm looking for a remote job, full-time or a long contract. Here's [my CV](https://ayfadli.dev/cv.pdf), and my email is contact@ayfadli.dev.
 
-I'm Fadli Ayoub, a software engineer in Rabat, Morocco. I build web apps in TypeScript, language-model tools in Python and systems projects in C, and I study at 1337 Coding School (UM6P, 42 Network).
+What I've been working on:
 
-**Open to a full-time or long-term contract role, fully remote from Morocco (UTC+1).**
+- [sondrift](https://github.com/ayfadli/sondrift) removes background noise from speech recordings without uploading them anywhere. I started it on 27 December 2026, so it's only a command-line tool for now. The noise removal model is Ceva's DPDFNet, I didn't train it. Don't give it music, it treats that as noise too.
+- [ZTE_MF283V](https://github.com/ayfadli/ZTE_MF283V) is a new admin interface for my 4G router. The one it ships with is about 4 MB. Mine is about 700 KB, in React, and runs as a Chrome extension, so you can try it without touching the firmware.
+- [ajizor.ma](https://ajizor.ma) is a shop for phone and tech accessories that I built for a client between July and October 2026. I was the only developer. It's Next.js and PostgreSQL, and a self-hosted bot confirms each order on WhatsApp. The code is private.
+- [Nedavo](https://nedavo-web-staging.nedavo.workers.dev) is my own product and it isn't finished. You write what you want to buy in Darija, Arabic, French or English, and local merchants send you offers.
 
-<p>
-  <a href="https://ayfadli.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-dark.svg"><img src="assets/button-site-light.svg" height="36" alt="Website: ayfadli.dev"></picture></a>
-  <a href="https://ayfadli.dev/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="36" alt="CV (PDF)"></picture></a>
-  <a href="https://www.linkedin.com/in/ayoub-fadli-555079195"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
-  <a href="mailto:contact@ayfadli.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="36" alt="Email: contact@ayfadli.dev"></picture></a>
-</p>
+From 1337:
 
-## In development
+- [Call-Me-Maybe](https://github.com/ayfadli/Call-Me-Maybe) makes a 0.6B model answer with function calls. It blocks every token that would break the JSON, so the format is always valid. The answer itself is right a bit over 90% of the time.
+- [Codexion](https://github.com/ayfadli/Codexion) is the dining philosophers problem in C, except they're coders sharing USB dongles and each one has a deadline.
+- [Fly-in](https://github.com/ayfadli/Fly-in) routes a fleet of drones through a map in Python, using Dijkstra and Yen's algorithm.
 
-<p>
-<a href="https://github.com/ayfadli/sondrift">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/sondrift-dark.svg">
-    <img src="assets/sondrift-light.svg" width="100%" alt="Sondrift: speech in, noise out. Sound levels of one recording, with the voice it kept in colour and the noise it removed in grey.">
-  </picture>
-</a>
-</p>
-
-**[Sondrift](https://github.com/ayfadli/sondrift)** cleans up speech recordings on your own computer. It removes background noise, cuts rumble and sets loudness, with no account and no upload. The engine and the command-line tool are written in Rust and work today on macOS. There is no desktop app yet.
-
-<sub>The picture is Sondrift's real output on its test recording, level in dB. Noise removal uses Ceva's open DPDFNet model. Recording: p257_287 by C. Valentini-Botinhao, University of Edinburgh, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
-
-## Code you can open
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ayfadli/ZTE_MF283V"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/router-dark.svg"><img src="assets/router-light.svg" width="100%" alt="ZTE router admin: the new interface, showing how the router is connected"></picture></a>
-      <br><b><a href="https://github.com/ayfadli/ZTE_MF283V">ZTE MF283V</a></b><br>
-      I replaced the admin pages of my 4G router with a React and TypeScript app under 1 MB. It runs as a Chrome extension, with no firmware change.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ayfadli/Call-Me-Maybe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/call-me-maybe-dark.svg"><img src="assets/call-me-maybe-light.svg" width="100%" alt="Call Me Maybe: the prompt Greet shrek becomes a valid JSON function call"></picture></a>
-      <br><b><a href="https://github.com/ayfadli/Call-Me-Maybe">Call Me Maybe</a></b><br>
-      A 0.6B-parameter model that always returns schema-valid function calls, because every token that would break the JSON is blocked. 1337 project, validated.
-    </td>
-  </tr>
-</table>
-
-## Also built
-
-- **[AJI ZOR](https://ajizor.ma)**, client work: a live store for phone and tech accessories in Morocco. I built the storefront, checkout and admin dashboard alone, with Next.js and PostgreSQL.
-- **[Nedavo](https://nedavo-web-staging.nedavo.workers.dev)**, my own product, in development: buyers describe what they need in Darija, Arabic, French or English, and compare offers from local merchants.
-- **[Fly-in](https://github.com/ayfadli/Fly-in)** and **[Codexion](https://github.com/ayfadli/Codexion)**, 1337 projects: drone routing with Dijkstra and Yen's algorithm in Python, and threads sharing locks without deadlock in C.
-
-**Tools:** TypeScript, React, Next.js, Python, C, PostgreSQL, Cloudflare Workers, Linux, Git
+More at [ayfadli.dev](https://ayfadli.dev) and on [LinkedIn](https://www.linkedin.com/in/ayoub-fadli-555079195).
