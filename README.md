@@ -5,7 +5,6 @@ I'm looking for a remote job, full-time or a long contract. Here's [my CV](https
 What I've been working on:
 
 - [sondrift](https://github.com/ayfadli/sondrift) removes background noise from speech recordings without uploading them anywhere. I started it on 27 December 2026, so it's only a command-line tool for now. The noise removal model is Ceva's DPDFNet, I didn't train it. Don't give it music, it treats that as noise too.
-- [ZTE_MF283V](https://github.com/ayfadli/ZTE_MF283V) is a new admin interface for my 4G router. The one it ships with is about 4 MB. Mine is about 700 KB, in React, and runs as a Chrome extension, so you can try it without touching the firmware.
 - [ajizor.ma](https://ajizor.ma) is a shop for phone and tech accessories that I built for a client between July and October 2026. I was the only developer. It's Next.js and PostgreSQL, and a self-hosted bot confirms each order on WhatsApp. The code is private.
 - [Nedavo](https://nedavo-web-staging.nedavo.workers.dev) is my own product and it isn't finished. You write what you want to buy in Darija, Arabic, French or English, and local merchants send you offers.
 
